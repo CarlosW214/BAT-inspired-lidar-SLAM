@@ -1,0 +1,132 @@
+[INFO] [launch]: All log files can be found below /home/carlo/.ros/log/2026-11-09-15-40-16-304976-CarlosW214-3799
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: config=/home/carlo/Bat_SLAM/ws_batslam/install/bat_slam_mapeo/share/bat_slam_mapeo/config/arreglo_tfmini_s.yaml  mundo=/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/worlds/salon_objetos.sdf (salon_objetos)  modelo en /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5
+[INFO] [launch.user]: cabeceo 'amplio_x5': posiciones -63.34°, -62.92°, -62.50°, -62.08°, -61.66°, -31.67°, -31.25°, -30.83°, -30.41°, -29.99°, +0.00°, +0.42°, +0.84°, +1.26°, +1.68°, +31.67°, +32.09°, +32.51°, +32.93°, +33.35°, +63.34°, +63.76°, +64.18°, +64.60°, +65.02° (zigzag)
+[INFO] [gazebo-1]: process started with pid [3803]
+[INFO] [parameter_bridge-2]: process started with pid [3804]
+[INFO] [ensamblador_nube-3]: process started with pid [3805]
+[parameter_bridge-2] [INFO] [1794260416.664637580] [puente_gz]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.665607870] [puente_gz]: Creating GZ->ROS Bridge: [/world/salon_objetos/model/arreglo_lidar/joint_state (gz.msgs.Model) -> /world/salon_objetos/model/arreglo_lidar/joint_state (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.669249810] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s00/points (gz.msgs.PointCloudPacked) -> /arreglo/s00/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.670171140] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s01/points (gz.msgs.PointCloudPacked) -> /arreglo/s01/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.670685940] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s02/points (gz.msgs.PointCloudPacked) -> /arreglo/s02/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.671144130] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s03/points (gz.msgs.PointCloudPacked) -> /arreglo/s03/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.671687460] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s04/points (gz.msgs.PointCloudPacked) -> /arreglo/s04/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.672181290] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s05/points (gz.msgs.PointCloudPacked) -> /arreglo/s05/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.672688980] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s06/points (gz.msgs.PointCloudPacked) -> /arreglo/s06/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.673110540] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s07/points (gz.msgs.PointCloudPacked) -> /arreglo/s07/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.673438230] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s08/points (gz.msgs.PointCloudPacked) -> /arreglo/s08/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.673818390] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s09/points (gz.msgs.PointCloudPacked) -> /arreglo/s09/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.674158050] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s10/points (gz.msgs.PointCloudPacked) -> /arreglo/s10/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.674487990] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s11/points (gz.msgs.PointCloudPacked) -> /arreglo/s11/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.674812890] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s12/points (gz.msgs.PointCloudPacked) -> /arreglo/s12/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.675155250] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s13/points (gz.msgs.PointCloudPacked) -> /arreglo/s13/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.675499950] [puente_gz]: Creating GZ->ROS Bridge: [/arreglo/s14/points (gz.msgs.PointCloudPacked) -> /arreglo/s14/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794260416.675836010] [puente_gz]: Creating ROS->GZ Bridge: [/arreglo/cabeceo (std_msgs/msg/Float64) -> /arreglo/cabeceo (gz.msgs.Double)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s00"]/sensor[@name="s00"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L55]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s01"]/sensor[@name="s01"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L81]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s02"]/sensor[@name="s02"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L107]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s03"]/sensor[@name="s03"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s04"]/sensor[@name="s04"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L159]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s05"]/sensor[@name="s05"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L185]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s06"]/sensor[@name="s06"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L211]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s07"]/sensor[@name="s07"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L237]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s08"]/sensor[@name="s08"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L263]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s09"]/sensor[@name="s09"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L289]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s10"]/sensor[@name="s10"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L315]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s11"]/sensor[@name="s11"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L341]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s12"]/sensor[@name="s12"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L367]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s13"]/sensor[@name="s13"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L393]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="arreglo_lidar"]/link[@name="s14"]/sensor[@name="s14"]/gz_frame_id:/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/models/arreglo_tfmini_s_cab_amplio_x5/arreglo_lidar/model.sdf:L419]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[ensamblador_nube-3] [INFO] [1794260417.070500410] [ensamblador_nube]: TFmini-S en 'salon_objetos': reduccion=media_ponderada, sigma=0.03 m, girando a 0.132 rev/s simulados, f_s'=50 Hz; guardo en /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos_cab_amplio_x5
+[parameter_bridge-2] [INFO] [1794260418.754831060] [puente_gz]: Passing message from ROS std_msgs/msg/Float64 to Gazebo gz.msgs.Double (showing msg only once per type)
+[ensamblador_nube-3] [INFO] [1794260421.513989140] [ensamblador_nube]: cabeceo asentado en la posición inicial a t=0.793 s
+[ensamblador_nube-3] [INFO] [1794260421.955637950] [ensamblador_nube]: Rejilla 5x5: desviación máx. entre rayos medidos y nominales = 0.0000°
+[ensamblador_nube-3] [INFO] [1794260442.496321749] [ensamblador_nube]: cabeceo: vuelta 1 -> posición 1 (-62.92°) a t=8.576 s
+[ensamblador_nube-3] [INFO] [1794260459.523446769] [ensamblador_nube]: cabeceo: vuelta 2 -> posición 2 (-62.50°) a t=16.152 s
+[ensamblador_nube-3] [INFO] [1794260480.053282269] [ensamblador_nube]: cabeceo: vuelta 3 -> posición 3 (-62.08°) a t=23.728 s
+[ensamblador_nube-3] [INFO] [1794260496.996489579] [ensamblador_nube]: cabeceo: vuelta 4 -> posición 4 (-61.66°) a t=31.304 s
+[ensamblador_nube-3] [INFO] [1794260517.491901101] [ensamblador_nube]: cabeceo: vuelta 5 -> posición 5 (-31.67°) a t=38.879 s
+[ensamblador_nube-3] [INFO] [1794260534.377948601] [ensamblador_nube]: cabeceo: vuelta 6 -> posición 6 (-31.25°) a t=46.455 s
+[ensamblador_nube-3] [INFO] [1794260554.960045159] [ensamblador_nube]: cabeceo: vuelta 7 -> posición 7 (-30.83°) a t=54.031 s
+[ensamblador_nube-3] [INFO] [1794260571.856179769] [ensamblador_nube]: cabeceo: vuelta 8 -> posición 8 (-30.41°) a t=61.607 s
+[ensamblador_nube-3] [INFO] [1794260592.318438940] [ensamblador_nube]: cabeceo: vuelta 9 -> posición 9 (-29.99°) a t=69.182 s
+[ensamblador_nube-3] [INFO] [1794260609.269514680] [ensamblador_nube]: cabeceo: vuelta 10 -> posición 10 (+0.00°) a t=76.758 s
+[ensamblador_nube-3] [INFO] [1794260629.673451024] [ensamblador_nube]: cabeceo: vuelta 11 -> posición 11 (+0.42°) a t=84.334 s
+[ensamblador_nube-3] [INFO] [1794260646.538305144] [ensamblador_nube]: cabeceo: vuelta 12 -> posición 12 (+0.84°) a t=91.910 s
+[ensamblador_nube-3] [INFO] [1794260666.912601700] [ensamblador_nube]: cabeceo: vuelta 13 -> posición 13 (+1.26°) a t=99.485 s
+[ensamblador_nube-3] [INFO] [1794260683.748689210] [ensamblador_nube]: cabeceo: vuelta 14 -> posición 14 (+1.68°) a t=107.061 s
+[ensamblador_nube-3] [INFO] [1794260704.313159632] [ensamblador_nube]: cabeceo: vuelta 15 -> posición 15 (+31.67°) a t=114.637 s
+[ensamblador_nube-3] [INFO] [1794260720.975558122] [ensamblador_nube]: cabeceo: vuelta 16 -> posición 16 (+32.09°) a t=122.213 s
+[ensamblador_nube-3] [INFO] [1794260741.277099096] [ensamblador_nube]: cabeceo: vuelta 17 -> posición 17 (+32.51°) a t=129.788 s
+[ensamblador_nube-3] [INFO] [1794260757.995943336] [ensamblador_nube]: cabeceo: vuelta 18 -> posición 18 (+32.93°) a t=137.364 s
+[ensamblador_nube-3] [INFO] [1794260778.193463498] [ensamblador_nube]: cabeceo: vuelta 19 -> posición 19 (+33.35°) a t=144.940 s
+[ensamblador_nube-3] [INFO] [1794260795.059076408] [ensamblador_nube]: cabeceo: vuelta 20 -> posición 20 (+63.34°) a t=152.516 s
+[ensamblador_nube-3] [INFO] [1794260815.152753412] [ensamblador_nube]: cabeceo: vuelta 21 -> posición 21 (+63.76°) a t=160.091 s
+[ensamblador_nube-3] [INFO] [1794260832.114119482] [ensamblador_nube]: cabeceo: vuelta 22 -> posición 22 (+64.18°) a t=167.667 s
+[ensamblador_nube-3] [INFO] [1794260852.351454565] [ensamblador_nube]: cabeceo: vuelta 23 -> posición 23 (+64.60°) a t=175.243 s
+[ensamblador_nube-3] [INFO] [1794260872.594697127] [ensamblador_nube]: cabeceo: vuelta 24 -> posición 24 (+65.02°) a t=182.819 s
+[ensamblador_nube-3] [INFO] [1794260889.335256027] [ensamblador_nube]: cabeceo: vuelta 25 -> posición 24 (+65.02°) a t=190.394 s
+[ensamblador_nube-3] [INFO] [1794260892.446066517] [ensamblador_nube]: vuelta 000: 142050 puntos, 0 sin retorno; mediciones/sensor 9470..9470 (esperado ≈9469.7); 1.0 % medidas con el servo en movimiento -> /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos_cab_amplio_x5/vuelta_000.npz
+[ensamblador_nube-3] [INFO] [1794260909.537269026] [ensamblador_nube]: cabeceo: vuelta 26 -> posición 23 (+64.60°) a t=197.970 s
+[ensamblador_nube-3] [INFO] [1794260926.290167826] [ensamblador_nube]: cabeceo: vuelta 27 -> posición 22 (+64.18°) a t=205.546 s
+[ensamblador_nube-3] [INFO] [1794260946.471965047] [ensamblador_nube]: cabeceo: vuelta 28 -> posición 21 (+63.76°) a t=213.122 s
+[ensamblador_nube-3] [INFO] [1794260963.155965877] [ensamblador_nube]: cabeceo: vuelta 29 -> posición 20 (+63.34°) a t=220.697 s
+[ensamblador_nube-3] [INFO] [1794260983.487127612] [ensamblador_nube]: cabeceo: vuelta 30 -> posición 19 (+33.35°) a t=228.273 s
+[ensamblador_nube-3] [INFO] [1794261000.295115952] [ensamblador_nube]: cabeceo: vuelta 31 -> posición 18 (+32.93°) a t=235.849 s
+[ensamblador_nube-3] [INFO] [1794261020.591311540] [ensamblador_nube]: cabeceo: vuelta 32 -> posición 17 (+32.51°) a t=243.425 s
+[ensamblador_nube-3] [INFO] [1794261037.393392730] [ensamblador_nube]: cabeceo: vuelta 33 -> posición 16 (+32.09°) a t=251.000 s
+[ensamblador_nube-3] [INFO] [1794261057.660490100] [ensamblador_nube]: cabeceo: vuelta 34 -> posición 15 (+31.67°) a t=258.576 s
+[ensamblador_nube-3] [INFO] [1794261074.361893870] [ensamblador_nube]: cabeceo: vuelta 35 -> posición 14 (+1.68°) a t=266.152 s
+[ensamblador_nube-3] [INFO] [1794261094.860001876] [ensamblador_nube]: cabeceo: vuelta 36 -> posición 13 (+1.26°) a t=273.728 s
+[ensamblador_nube-3] [INFO] [1794261111.600561586] [ensamblador_nube]: cabeceo: vuelta 37 -> posición 12 (+0.84°) a t=281.304 s
+[gazebo-1] NodeShared::Publish() Error: Interrupted system call
+[ensamblador_nube-3] [INFO] [1794261131.905434510] [ensamblador_nube]: cabeceo: vuelta 38 -> posición 11 (+0.42°) a t=288.879 s
+[ensamblador_nube-3] [INFO] [1794261148.698909450] [ensamblador_nube]: cabeceo: vuelta 39 -> posición 10 (+0.00°) a t=296.455 s
+[ensamblador_nube-3] [INFO] [1794261169.111952243] [ensamblador_nube]: cabeceo: vuelta 40 -> posición 9 (-29.99°) a t=304.031 s
+[ensamblador_nube-3] [INFO] [1794261186.082894673] [ensamblador_nube]: cabeceo: vuelta 41 -> posición 8 (-30.41°) a t=311.607 s
+[ensamblador_nube-3] [INFO] [1794261206.596277837] [ensamblador_nube]: cabeceo: vuelta 42 -> posición 7 (-30.83°) a t=319.182 s
+[ensamblador_nube-3] [INFO] [1794261223.489934297] [ensamblador_nube]: cabeceo: vuelta 43 -> posición 6 (-31.25°) a t=326.758 s
+[ensamblador_nube-3] [INFO] [1794261243.794906595] [ensamblador_nube]: cabeceo: vuelta 44 -> posición 5 (-31.67°) a t=334.334 s
+[ensamblador_nube-3] [INFO] [1794261260.655095205] [ensamblador_nube]: cabeceo: vuelta 45 -> posición 4 (-61.66°) a t=341.910 s
+[ensamblador_nube-3] [INFO] [1794261281.003100545] [ensamblador_nube]: cabeceo: vuelta 46 -> posición 3 (-62.08°) a t=349.485 s
+[ensamblador_nube-3] [INFO] [1794261297.846487055] [ensamblador_nube]: cabeceo: vuelta 47 -> posición 2 (-62.50°) a t=357.061 s
+[ensamblador_nube-3] [INFO] [1794261318.327064841] [ensamblador_nube]: cabeceo: vuelta 48 -> posición 1 (-62.92°) a t=364.637 s
+[ensamblador_nube-3] [INFO] [1794261338.868504024] [ensamblador_nube]: cabeceo: vuelta 49 -> posición 0 (-63.34°) a t=372.213 s
+[ensamblador_nube-3] [INFO] [1794261355.585880634] [ensamblador_nube]: cabeceo: vuelta 50 -> posición 0 (-63.34°) a t=379.788 s
+[ensamblador_nube-3] [INFO] [1794261358.668680064] [ensamblador_nube]: vuelta 001: 142050 puntos, 0 sin retorno; mediciones/sensor 9470..9470 (esperado ≈9469.7); 1.0 % medidas con el servo en movimiento -> /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos_cab_amplio_x5/vuelta_001.npz
+[ensamblador_nube-3] [INFO] [1794261375.993550256] [ensamblador_nube]: cabeceo: vuelta 51 -> posición 1 (-62.92°) a t=387.364 s
+[ensamblador_nube-3] [INFO] [1794261393.040809086] [ensamblador_nube]: cabeceo: vuelta 52 -> posición 2 (-62.50°) a t=394.940 s
+[ensamblador_nube-3] [INFO] [1794261413.397087178] [ensamblador_nube]: cabeceo: vuelta 53 -> posición 3 (-62.08°) a t=402.516 s
+[ensamblador_nube-3] [INFO] [1794261430.413382138] [ensamblador_nube]: cabeceo: vuelta 54 -> posición 4 (-61.66°) a t=410.091 s
+[ensamblador_nube-3] [INFO] [1794261447.254580388] [ensamblador_nube]: cabeceo: vuelta 55 -> posición 5 (-31.67°) a t=417.667 s
+[ensamblador_nube-3] [INFO] [1794261470.758184107] [ensamblador_nube]: cabeceo: vuelta 56 -> posición 6 (-31.25°) a t=425.243 s
+[gazebo-1] NodeShared::Publish() Error: Interrupted system call
+[ensamblador_nube-3] [INFO] [1794261489.507965080] [ensamblador_nube]: cabeceo: vuelta 57 -> posición 7 (-30.83°) a t=432.819 s
+[ensamblador_nube-3] [INFO] [1794261507.861600970] [ensamblador_nube]: cabeceo: vuelta 58 -> posición 8 (-30.41°) a t=440.394 s
+[ensamblador_nube-3] [INFO] [1794261525.385468814] [ensamblador_nube]: cabeceo: vuelta 59 -> posición 9 (-29.99°) a t=447.970 s
+[ensamblador_nube-3] [INFO] [1794261543.936175920] [ensamblador_nube]: cabeceo: vuelta 60 -> posición 10 (+0.00°) a t=455.546 s
+[ensamblador_nube-3] [INFO] [1794261564.006576943] [ensamblador_nube]: cabeceo: vuelta 61 -> posición 11 (+0.42°) a t=463.122 s
+[ensamblador_nube-3] [INFO] [1794261581.205288962] [ensamblador_nube]: cabeceo: vuelta 62 -> posición 12 (+0.84°) a t=470.697 s
+[ensamblador_nube-3] [INFO] [1794261601.294179212] [ensamblador_nube]: cabeceo: vuelta 63 -> posición 13 (+1.26°) a t=478.273 s
+[ensamblador_nube-3] [INFO] [1794261621.200711044] [ensamblador_nube]: cabeceo: vuelta 64 -> posición 14 (+1.68°) a t=485.849 s
+[ensamblador_nube-3] [INFO] [1794261644.906261638] [ensamblador_nube]: cabeceo: vuelta 65 -> posición 15 (+31.67°) a t=493.425 s
+[ensamblador_nube-3] [INFO] [1794261668.585879609] [ensamblador_nube]: cabeceo: vuelta 66 -> posición 16 (+32.09°) a t=501.000 s
+[ensamblador_nube-3] [INFO] [1794261689.431932795] [ensamblador_nube]: cabeceo: vuelta 67 -> posición 17 (+32.51°) a t=508.576 s
+[ensamblador_nube-3] [INFO] [1794261713.134279535] [ensamblador_nube]: cabeceo: vuelta 68 -> posición 18 (+32.93°) a t=516.152 s
+[ensamblador_nube-3] [INFO] [1794261733.852369711] [ensamblador_nube]: cabeceo: vuelta 69 -> posición 19 (+33.35°) a t=523.728 s
+[gazebo-1] NodeShared::Publish() Error: Interrupted system call
+[ensamblador_nube-3] [INFO] [1794261757.555855356] [ensamblador_nube]: cabeceo: vuelta 70 -> posición 20 (+63.34°) a t=531.304 s
+[ensamblador_nube-3] [INFO] [1794261781.212911264] [ensamblador_nube]: cabeceo: vuelta 71 -> posición 21 (+63.76°) a t=538.879 s
+[ensamblador_nube-3] [INFO] [1794261802.172924735] [ensamblador_nube]: cabeceo: vuelta 72 -> posición 22 (+64.18°) a t=546.455 s
+[ensamblador_nube-3] [INFO] [1794261825.760270771] [ensamblador_nube]: cabeceo: vuelta 73 -> posición 23 (+64.60°) a t=554.031 s
+[ensamblador_nube-3] [INFO] [1794261849.555312150] [ensamblador_nube]: cabeceo: vuelta 74 -> posición 24 (+65.02°) a t=561.607 s
+[ensamblador_nube-3] [INFO] [1794261870.235093539] [ensamblador_nube]: cabeceo: vuelta 75 -> posición 24 (+65.02°) a t=569.182 s
+[ensamblador_nube-3] [INFO] [1794261873.533340327] [ensamblador_nube]: vuelta 002: 142050 puntos, 0 sin retorno; mediciones/sensor 9470..9470 (esperado ≈9469.7); 1.0 % medidas con el servo en movimiento -> /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos_cab_amplio_x5/vuelta_002.npz
+[ensamblador_nube-3] [INFO] [1794261873.661069588] [ensamblador_nube]: Corrida completa: 3 vueltas guardadas en /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos_cab_amplio_x5
+[INFO] [ensamblador_nube-3]: process has finished cleanly [pid 3805]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[ERROR] [gazebo-1]: process has died [pid 3803, exit code -9, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r /home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/worlds/salon_objetos.sdf -s --headless-rendering --force-version 8'].
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[parameter_bridge-2] [INFO] [1794261879.648476743] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 3804]

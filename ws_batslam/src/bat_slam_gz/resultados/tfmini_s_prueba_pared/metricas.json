@@ -1,0 +1,431 @@
+{
+  "modelo": "TFmini-S",
+  "mundo": "prueba_pared",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/config/arreglo_tfmini_s.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/resultados/tfmini_s_prueba_pared",
+  "n_vueltas": 3,
+  "n_puntos": 17055,
+  "n_sin_retorno": 0,
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.03,
+  "error_mapa": {
+    "n_puntos": 17055,
+    "media_m": 0.02182888588396865,
+    "rmse_m": 0.026528003459092488,
+    "p95_m": 0.048249448870867684,
+    "max_m": 0.11550230695265044,
+    "pct_dentro_umbral": 99.96481970096745,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "pared_prueba": {
+      "puntos_a_10cm": 15912,
+      "detectado": true
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "piso": {
+      "puntos_a_10cm": 1137,
+      "detectado": true
+    },
+    "techo": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.78787878787875,
+  "prueba_pared": {
+    "sensor_mas_cercano_a_0": 0,
+    "sensor_evaluado": 1,
+    "nota": "s00 es el más cercano a 0° pero su haz ve el piso a 1.49 m, antes de la pared; se evalúa s01.",
+    "resultado_mas_cercano_a_0": {
+      "sensor": 0,
+      "theta_deg": -0.81,
+      "n": 1137,
+      "d_min_m": 1.472398042678833,
+      "d_min_std_m": 0.0,
+      "pared_reconstruida_m": 1.502250908769069,
+      "psi_medio_deg": 0.0,
+      "ve_piso_antes_de_la_pared": true,
+      "piso_desde_m": 1.4902779798821628
+    },
+    "distancia_pared_m": 3.0,
+    "tolerancia_m": 0.03,
+    "resultado": {
+      "sensor": 1,
+      "theta_deg": 1.23,
+      "n": 1137,
+      "d_min_m": 2.970003604888916,
+      "d_min_std_m": 0.0,
+      "pared_reconstruida_m": 2.999319259634711,
+      "psi_medio_deg": 0.0,
+      "ve_piso_antes_de_la_pared": false,
+      "piso_desde_m": null
+    },
+    "cumple": true,
+    "por_sensor": [
+      {
+        "sensor": 0,
+        "theta_deg": -0.81,
+        "n": 1137,
+        "d_min_m": 1.472398042678833,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 1.502250908769069,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": true,
+        "piso_desde_m": 1.4902779798821628
+      },
+      {
+        "sensor": 1,
+        "theta_deg": 1.23,
+        "n": 1137,
+        "d_min_m": 2.970003604888916,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.999319259634711,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 2,
+        "theta_deg": 3.34,
+        "n": 1137,
+        "d_min_m": 2.972123384475708,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9970748942497956,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 3,
+        "theta_deg": 5.45,
+        "n": 1137,
+        "d_min_m": 2.978287935256958,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9948244671092414,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 4,
+        "theta_deg": 7.57,
+        "n": 1137,
+        "d_min_m": 2.9885993003845215,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.992552622406304,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 5,
+        "theta_deg": 9.66,
+        "n": 1137,
+        "d_min_m": 3.0028703212738037,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9902921925164097,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 6,
+        "theta_deg": 11.76,
+        "n": 1137,
+        "d_min_m": 3.0214173793792725,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9879975729214063,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 7,
+        "theta_deg": 13.87,
+        "n": 1137,
+        "d_min_m": 3.0444304943084717,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.985661390656165,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 8,
+        "theta_deg": 15.950000000000001,
+        "n": 1137,
+        "d_min_m": 3.0715675354003906,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9833179256064755,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 9,
+        "theta_deg": 18.04,
+        "n": 1137,
+        "d_min_m": 3.103483200073242,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9809176728303353,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 10,
+        "theta_deg": 20.13,
+        "n": 1137,
+        "d_min_m": 3.1402883529663086,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.978461275126797,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 11,
+        "theta_deg": 22.24,
+        "n": 1137,
+        "d_min_m": 3.1826958656311035,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9759242244542827,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 12,
+        "theta_deg": 24.35,
+        "n": 1137,
+        "d_min_m": 3.2307004928588867,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9733097041413825,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 13,
+        "theta_deg": 26.46,
+        "n": 1137,
+        "d_min_m": 3.284698009490967,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.9706115990579587,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      },
+      {
+        "sensor": 14,
+        "theta_deg": 28.56,
+        "n": 1137,
+        "d_min_m": 3.3448486328125,
+        "d_min_std_m": 0.0,
+        "pared_reconstruida_m": 2.967837254075223,
+        "psi_medio_deg": 0.0,
+        "ve_piso_antes_de_la_pared": false,
+        "piso_desde_m": null
+      }
+    ]
+  },
+  "elevaciones": {
+    "por_sensor": [
+      {
+        "sensor": 0,
+        "theta_yaml_deg": -0.81,
+        "n_subrayos": 3964,
+        "n_imposibles": 0,
+        "theta_medido_deg": -0.8311924292465566,
+        "error_deg": -0.02119242924655651,
+        "dispersion_deg": 0.008369055337479614,
+        "cumple_0p1": true
+      },
+      {
+        "sensor": 1,
+        "theta_yaml_deg": 1.23,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 2,
+        "theta_yaml_deg": 3.34,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 3,
+        "theta_yaml_deg": 5.45,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 4,
+        "theta_yaml_deg": 7.57,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 5,
+        "theta_yaml_deg": 9.66,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 6,
+        "theta_yaml_deg": 11.76,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 7,
+        "theta_yaml_deg": 13.87,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 8,
+        "theta_yaml_deg": 15.950000000000001,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 9,
+        "theta_yaml_deg": 18.04,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 10,
+        "theta_yaml_deg": 20.13,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 11,
+        "theta_yaml_deg": 22.24,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 12,
+        "theta_yaml_deg": 24.35,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 13,
+        "theta_yaml_deg": 26.46,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      },
+      {
+        "sensor": 14,
+        "theta_yaml_deg": 28.56,
+        "n_subrayos": 0,
+        "n_imposibles": 0,
+        "theta_medido_deg": null,
+        "error_deg": null,
+        "cumple_0p1": null,
+        "nota": "sin impactos en superficies horizontales dentro del rango"
+      }
+    ],
+    "residuo_distancia": {
+      "n": 150000,
+      "media_m": -0.0010660748464301074,
+      "mediana_abs_m": 0.00048643589363761564,
+      "p95_abs_m": 0.0015959231270703533,
+      "max_abs_m": 0.05594599372925613
+    },
+    "sin_retorno_esperado_con_retorno": 0,
+    "con_retorno_esperado_sin_retorno": 0,
+    "nota": "en prueba_pared solo piso/techo son horizontales"
+  },
+  "comparacion": [],
+  "avisos": []
+}

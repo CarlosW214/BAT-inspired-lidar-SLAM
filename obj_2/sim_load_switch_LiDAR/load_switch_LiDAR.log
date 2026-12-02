@@ -1,0 +1,154 @@
+LTspice 24.1.4 for Windows
+Circuit: D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\load_switch_LiDAR.net
+Start Time: Tue Dec  1 21:33:14 2026
+Options: plotwinsize=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+.step rg=15000 vto_q1=-1
+.step rg=1000 vto_q1=-1
+.step rg=15000 vto_q1=-1.42
+.step rg=1000 vto_q1=-1.42
+Total elapsed time: 1.456 seconds.
+
+Files loaded:
+D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\load_switch_LiDAR.net
+C:\Users\carlo\AppData\Local\LTspice\lib\cmp\standard.mos
+D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\AO3401A_aprox.lib
+
+
+Measurement: Vgs_on
+  step	V(g1)-V(in)	at
+     1	-1.97467162573	0.14
+     2	-4.54271344772	0.14
+     3	-1.97242965432	0.14
+     4	-4.54271380404	0.14
+
+Measurement: Vds_on
+  step	V(in)-V(out)	at
+     1	0.0102229118347	0.14
+     2	0.00652933120728	0.14
+     3	0.0141638695347	0.14
+     4	0.00671755948595	0.14
+
+Measurement: Id_on
+  step	abs(Id(MQ1))	at
+     1	0.138566508889	0.14
+     2	0.138669751908	0.14
+     3	0.138457182239	0.14
+     4	0.138664425441	0.14
+
+Measurement: Rds_on
+  step	Vds_on/Id_on
+     1	0.0737762098264
+     2	0.0470854755088
+     3	0.102297831761
+     4	0.0484447215973
+
+Measurement: Vout_on
+  step	V(out)	at
+     1	4.98838949203	0.14
+     2	4.99207925797	0.14
+     3	4.98444948801	0.14
+     4	4.99189138412	0.14
+
+Measurement: Vds_pico
+  step	MAX(V(in)-V(out))	FROM	TO
+     1	0.0590662956238	0.15	0.305
+     2	0.0375771522522	0.15	0.305
+     3	0.0831956863403	0.15	0.305
+     4	0.0386652946472	0.15	0.305
+
+Measurement: Vout_min_pico
+  step	MIN(V(out))	FROM	TO
+     1	4.93296098709	0.15	0.305
+     2	4.95444154739	0.15	0.305
+     3	4.90883874893	0.15	0.305
+     4	4.95335435867	0.15	0.305
+
+Measurement: t_on10
+  step	V(out)=0.5
+     1	0.0303270804552
+     2	0.0111917356219
+     3	0.0460949585553
+     4	0.0117515575826
+
+Measurement: t_on90
+  step	V(out)=4.5
+     1	0.0355814153804
+     2	0.0114169352554
+     3	0.0555899247883
+     4	0.0120042002373
+
+Measurement: Iinrush
+  step	MAX(abs(Id(MQ1)))	FROM	TO
+     1	0.145372405648	0.01	0.145
+     2	0.388365626335	0.01	0.145
+     3	0.141123756766	0.01	0.145
+     4	0.351901739836	0.01	0.145
+
+Measurement: Pq1_max
+  step	MAX(V(in)-V(out))*abs(Id(MQ1))	FROM	TO
+     1	0.195019068672	0.01	0.305
+     2	0.726142624398	0.01	0.305
+     3	0.185288527393	0.01	0.305
+     4	0.66615403757	0.01	0.305
+
+Measurement: Eon
+  step	INTEG(V(in)-V(out))*abs(Id(MQ1))	FROM	TO
+     1	0.00110889942731	0.01	0.145
+     2	0.000283481105548	0.01	0.145
+     3	0.00176941136246	0.01	0.145
+     4	0.000290832309735	0.01	0.145
+
+Measurement: Pq1_prom
+  step	AVG(V(in)-V(out))*abs(Id(MQ1))	FROM	TO
+     1	0.00593841250182	0.15	0.3
+     2	0.00381345514673	0.15	0.3
+     3	0.00822856696302	0.15	0.3
+     4	0.00392357740395	0.15	0.3
+
+Measurement: t_off90
+  step	V(out)=4.5
+     1	0.339823057995
+     2	0.379236012689
+     3	0.324013790134
+     4	0.363428912831
+
+Measurement: t_off10
+  step	V(out)=0.5
+     1	0.348137367544
+     2	0.38755031936
+     3	0.329995025975
+     4	0.369410150925
+
+Measurement: Eoff
+  step	INTEG(V(in)-V(out))*abs(Id(MQ1))	FROM	TO
+     1	0.00120404612119	0.31	0.6
+     2	0.00124675693124	0.31	0.6
+     3	0.000819253752588	0.31	0.6
+     4	0.000867380687098	0.31	0.6
+
+Measurement: Idrv
+  step	abs(I(R13))	at
+     1	0.000201548056613	0.14
+     2	0.000454285897728	0.14
+     3	0.0002016975413	0.14
+     4	0.00045428068418	0.14
+
+Measurement: Vgs_min
+  step	MIN(V(g1)-V(in))	FROM	TO
+     1	-1.99972748756	0	0.6
+     2	-4.5433562398	0	0.6
+     3	-2.00008058548	0	0.6
+     4	-4.54337456822	0	0.6
+
+Measurement: Vgs_max
+  step	MAX(V(g1)-V(in))	FROM	TO
+     1	0	0	0.6
+     2	9.53674316406e-07	0	0.6
+     3	0	0	0.6
+     4	9.53674316406e-07	0	0.6

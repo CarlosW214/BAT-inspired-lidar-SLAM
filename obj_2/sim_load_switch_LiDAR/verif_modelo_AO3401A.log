@@ -1,0 +1,20 @@
+LTspice 24.1.4 for Windows
+Circuit: D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\verif_modelo_AO3401A.cir
+Start Time: Tue Dec  1 21:26:13 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.036 seconds.
+
+Files loaded:
+D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\verif_modelo_AO3401A.cir
+D:\Bat SLAM\obj_2\sim_load_switch_LiDAR\AO3401A_aprox.lib
+
+RDS_10V: V(d1)/(-4)=0.0409840494394
+RDS_4V5: V(d2)/(-3.5)=0.0473289915494
+RDS_2V5: V(d3)/(-2.5)=0.061597776413
+VGSTH: V(d4)=-0.878542661667
+VSD: V(s5)=-0.713161170483

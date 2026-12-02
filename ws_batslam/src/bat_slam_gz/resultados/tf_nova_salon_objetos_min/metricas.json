@@ -1,0 +1,110 @@
+{
+  "modelo": "TF-Nova",
+  "mundo": "salon_objetos",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/config/arreglo_tf_nova.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/resultados/tf_nova_salon_objetos_min",
+  "n_vueltas": 3,
+  "n_puntos": 17190,
+  "n_sin_retorno": 0,
+  "reduccion": "min",
+  "sigma_m": 0.025,
+  "error_mapa": {
+    "n_puntos": 17190,
+    "media_m": 0.12763115449039328,
+    "rmse_m": 0.17913279725658,
+    "p95_m": 0.3715013045916679,
+    "max_m": 0.7224633379445164,
+    "pct_dentro_umbral": 54.13030831879,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "mesa_1": {
+      "puntos_a_10cm": 124,
+      "detectado": true
+    },
+    "mesa_2": {
+      "puntos_a_10cm": 122,
+      "detectado": true
+    },
+    "mesa_3": {
+      "puntos_a_10cm": 335,
+      "detectado": true
+    },
+    "objetivo_h010": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h050": {
+      "puntos_a_10cm": 6,
+      "detectado": true
+    },
+    "objetivo_h100": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h150": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 2706,
+      "detectado": true
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 417,
+      "detectado": true
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 1344,
+      "detectado": true
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 929,
+      "detectado": true
+    },
+    "piso": {
+      "puntos_a_10cm": 1964,
+      "detectado": true
+    },
+    "poste": {
+      "puntos_a_10cm": 521,
+      "detectado": true
+    },
+    "silla_1": {
+      "puntos_a_10cm": 212,
+      "detectado": true
+    },
+    "silla_2": {
+      "puntos_a_10cm": 181,
+      "detectado": true
+    },
+    "silla_3": {
+      "puntos_a_10cm": 142,
+      "detectado": true
+    },
+    "techo": {
+      "puntos_a_10cm": 302,
+      "detectado": true
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0,
+    382.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.1512605042017,
+  "comparacion": [],
+  "avisos": []
+}

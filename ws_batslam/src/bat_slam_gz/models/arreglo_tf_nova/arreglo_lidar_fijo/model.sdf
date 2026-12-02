@@ -1,0 +1,435 @@
+<?xml version="1.0"?>
+<!-- GENERADO por generar_modelo.py desde arreglo_tf_nova.yaml. No editar a mano. -->
+<sdf version="1.9">
+  <model name="arreglo_lidar_fijo">
+    <link name="base">
+      <pose>0 0 0 0 0 0</pose>
+      <inertial><mass>0.01</mass><inertia><ixx>1e-06</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-06</iyy><iyz>0</iyz><izz>1e-06</izz></inertia></inertial>
+      <visual name="mastil">
+        <pose>0 0 0.015 0 0 0</pose>
+        <geometry><cylinder><radius>0.008</radius><length>0.03</length></cylinder></geometry>
+        <material><ambient>0.3 0.3 0.3 1</ambient><diffuse>0.3 0.3 0.3 1</diffuse></material>
+      </visual>
+    </link>
+    <joint name="fijo_mundo" type="fixed">
+      <parent>world</parent>
+      <child>base</child>
+    </joint>
+
+    <link name="cabezal">
+      <pose>0 0 0.218 0 0 0</pose>
+      <inertial><mass>0.01</mass><inertia><ixx>1e-06</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-06</iyy><iyz>0</iyz><izz>1e-06</izz></inertia></inertial>
+      <visual name="placa">
+        <pose>0.0025 0 0 0 0 0</pose>
+        <geometry><box><size>0.045 0.01 0.356</size></box></geometry>
+        <material><ambient>0.8 0.4 0.1 1</ambient><diffuse>0.8 0.4 0.1 1</diffuse></material>
+      </visual>
+    </link>
+    <joint name="giro" type="revolute">
+      <parent>base</parent>
+      <child>cabezal</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit><lower>-1e16</lower><upper>1e16</upper><effort>1e6</effort><velocity>1e6</velocity></limit>
+        <dynamics><damping>0</damping><friction>0</friction></dynamics>
+      </axis>
+    </joint>
+
+    <link name="s00">
+      <!-- elevación -2.4600 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.168 0 0.0429350996 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s00" type="gpu_lidar">
+          <topic>/arreglo/s00</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s00</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s00" type="fixed">
+      <parent>cabezal</parent>
+      <child>s00</child>
+    </joint>
+
+    <link name="s01">
+      <!-- elevación -0.5400 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.144 0 0.00942477796 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s01" type="gpu_lidar">
+          <topic>/arreglo/s01</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s01</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s01" type="fixed">
+      <parent>cabezal</parent>
+      <child>s01</child>
+    </joint>
+
+    <link name="s02">
+      <!-- elevación 1.1900 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.12 0 -0.0207694181 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s02" type="gpu_lidar">
+          <topic>/arreglo/s02</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s02</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s02" type="fixed">
+      <parent>cabezal</parent>
+      <child>s02</child>
+    </joint>
+
+    <link name="s03">
+      <!-- elevación 3.0800 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.096 0 -0.053756141 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s03" type="gpu_lidar">
+          <topic>/arreglo/s03</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s03</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s03" type="fixed">
+      <parent>cabezal</parent>
+      <child>s03</child>
+    </joint>
+
+    <link name="s04">
+      <!-- elevación 4.9800 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.072 0 -0.0869173967 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s04" type="gpu_lidar">
+          <topic>/arreglo/s04</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s04</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s04" type="fixed">
+      <parent>cabezal</parent>
+      <child>s04</child>
+    </joint>
+
+    <link name="s05">
+      <!-- elevación 6.9300 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.048 0 -0.120951317 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s05" type="gpu_lidar">
+          <topic>/arreglo/s05</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s05</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s05" type="fixed">
+      <parent>cabezal</parent>
+      <child>s05</child>
+    </joint>
+
+    <link name="s06">
+      <!-- elevación 8.8800 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 -0.024 0 -0.154985238 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s06" type="gpu_lidar">
+          <topic>/arreglo/s06</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s06</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s06" type="fixed">
+      <parent>cabezal</parent>
+      <child>s06</child>
+    </joint>
+
+    <link name="s07">
+      <!-- elevación 10.8100 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0 0 -0.188670092 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s07" type="gpu_lidar">
+          <topic>/arreglo/s07</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s07</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s07" type="fixed">
+      <parent>cabezal</parent>
+      <child>s07</child>
+    </joint>
+
+    <link name="s08">
+      <!-- elevación 12.7400 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.024 0 -0.222354947 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s08" type="gpu_lidar">
+          <topic>/arreglo/s08</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s08</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s08" type="fixed">
+      <parent>cabezal</parent>
+      <child>s08</child>
+    </joint>
+
+    <link name="s09">
+      <!-- elevación 14.6900 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.048 0 -0.256388867 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s09" type="gpu_lidar">
+          <topic>/arreglo/s09</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s09</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s09" type="fixed">
+      <parent>cabezal</parent>
+      <child>s09</child>
+    </joint>
+
+    <link name="s10">
+      <!-- elevación 16.6100 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.072 0 -0.289899189 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s10" type="gpu_lidar">
+          <topic>/arreglo/s10</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s10</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s10" type="fixed">
+      <parent>cabezal</parent>
+      <child>s10</child>
+    </joint>
+
+    <link name="s11">
+      <!-- elevación 18.5400 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.096 0 -0.323584043 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s11" type="gpu_lidar">
+          <topic>/arreglo/s11</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s11</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s11" type="fixed">
+      <parent>cabezal</parent>
+      <child>s11</child>
+    </joint>
+
+    <link name="s12">
+      <!-- elevación 20.1500 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.12 0 -0.351683844 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s12" type="gpu_lidar">
+          <topic>/arreglo/s12</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s12</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s12" type="fixed">
+      <parent>cabezal</parent>
+      <child>s12</child>
+    </joint>
+
+    <link name="s13">
+      <!-- elevación 21.7300 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.144 0 -0.379260046 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s13" type="gpu_lidar">
+          <topic>/arreglo/s13</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s13</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s13" type="fixed">
+      <parent>cabezal</parent>
+      <child>s13</child>
+    </joint>
+
+    <link name="s14">
+      <!-- elevación 23.3200 deg  ->  pitch_sdf = -θ -->
+      <pose relative_to="cabezal">0.03 0 0.168 0 -0.407010782 0</pose>
+      <inertial><mass>0.001</mass><inertia><ixx>1e-07</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-07</iyy><iyz>0</iyz><izz>1e-07</izz></inertia></inertial>
+        <sensor name="s14" type="gpu_lidar">
+          <topic>/arreglo/s14</topic>
+          <update_rate>90</update_rate>
+          <always_on>true</always_on>
+          <visualize>false</visualize>
+          <gz_frame_id>s14</gz_frame_id>
+          <lidar>
+            <scan>
+              <horizontal><samples>519</samples><resolution>1</resolution>
+                <min_angle>-0.122173048</min_angle><max_angle>0.122173048</max_angle></horizontal>
+              <vertical><samples>2</samples><resolution>1</resolution>
+                <min_angle>-0.00872664626</min_angle><max_angle>0.00872664626</max_angle></vertical>
+            </scan>
+            <range><min>0.1</min><max>14</max><resolution>0.01</resolution></range>
+          </lidar>
+        </sensor>
+    </link>
+    <joint name="fijo_s14" type="fixed">
+      <parent>cabezal</parent>
+      <child>s14</child>
+    </joint>
+
+    <plugin filename="gz-sim-joint-controller-system" name="gz::sim::systems::JointController">
+      <joint_name>giro</joint_name>
+      <initial_velocity>0</initial_velocity>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+    </plugin>
+  </model>
+</sdf>

@@ -1,2 +1,21 @@
-# .gitignore
-    Protocolo/
+# Documentos del protocolo (no se versionan)
+Protocolo/
+
+# ROS 2 (colcon)
+ws_batslam/build/
+ws_batslam/install/
+ws_batslam/log/
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad: historial local (es un repo git propio) y respaldos
+**/.history/
+*-backups/
+*.lck
+fp-info-cache
+
+# Datos regenerables y pesados (nubes de puntos, salidas de LTspice)
+*.npz
+*.raw

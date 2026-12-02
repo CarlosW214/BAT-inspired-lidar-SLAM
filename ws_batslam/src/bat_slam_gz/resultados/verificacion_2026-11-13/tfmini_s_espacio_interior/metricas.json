@@ -1,0 +1,106 @@
+{
+  "modelo": "TFmini-S",
+  "mundo": "espacio_interior",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/config/arreglo_tfmini_s.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/resultados/verificacion_2026-11-13/tfmini_s_espacio_interior",
+  "n_vueltas": 3,
+  "n_puntos": 17055,
+  "n_sin_retorno": 0,
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.03,
+  "error_mapa": {
+    "n_puntos": 17055,
+    "media_m": 0.025829387110445096,
+    "rmse_m": 0.0647026402380401,
+    "p95_m": 0.05257760624366904,
+    "max_m": 1.3389334588398776,
+    "pct_dentro_umbral": 97.49633538551744,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "caja_1": {
+      "puntos_a_10cm": 839,
+      "detectado": true
+    },
+    "caja_2": {
+      "puntos_a_10cm": 2549,
+      "detectado": true
+    },
+    "caja_3": {
+      "puntos_a_10cm": 44,
+      "detectado": true
+    },
+    "cilindro": {
+      "puntos_a_10cm": 197,
+      "detectado": true
+    },
+    "esfera": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h010": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h050": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h100": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h150": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 5776,
+      "detectado": true
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 1201,
+      "detectado": true
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 2690,
+      "detectado": true
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 1652,
+      "detectado": true
+    },
+    "piso": {
+      "puntos_a_10cm": 830,
+      "detectado": true
+    },
+    "poste": {
+      "puntos_a_10cm": 190,
+      "detectado": true
+    },
+    "techo": {
+      "puntos_a_10cm": 660,
+      "detectado": true
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.78787878787875,
+  "comparacion": [],
+  "avisos": []
+}

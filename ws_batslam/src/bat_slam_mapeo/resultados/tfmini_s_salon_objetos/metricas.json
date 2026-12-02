@@ -1,0 +1,166 @@
+{
+  "modelo": "TFmini-S",
+  "mundo": "salon_objetos",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/config/arreglo_tfmini_s.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos",
+  "n_vueltas": 3,
+  "n_puntos": 17055,
+  "n_sin_retorno": 0,
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.03,
+  "error_mapa": {
+    "n_puntos": 17055,
+    "media_m": 0.019100731930816114,
+    "rmse_m": 0.0270875353093379,
+    "p95_m": 0.04683284387133503,
+    "max_m": 0.29820488604471246,
+    "pct_dentro_umbral": 99.3374377015538,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "mesa_1": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "mesa_2": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "mesa_3": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h010": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h050": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h100": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h150": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 2514,
+      "detectado": true
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 2632,
+      "detectado": true
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 3369,
+      "detectado": true
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 3360,
+      "detectado": true
+    },
+    "piso": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "poste": {
+      "puntos_a_10cm": 36,
+      "detectado": true
+    },
+    "silla_1": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "silla_2": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "silla_3": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "techo": {
+      "puntos_a_10cm": 5031,
+      "detectado": true
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.78787878787875,
+  "mapeo": {
+    "caja_interior": [
+      -1.5,
+      6.5,
+      -3.5,
+      3.5,
+      0.0,
+      3.0
+    ],
+    "posiciones_servo": 1,
+    "tiempo_imagen_real_s": 0.7575757575757576,
+    "tiempo_total_real_s": 2.2727272727272725,
+    "puntos_por_imagen": 5685.0,
+    "completitud": {
+      "paso_superficie_m": 0.025,
+      "area_m2": 211.78655207569952,
+      "n_muestras": 340924,
+      "caja_interior": [
+        -1.5,
+        6.5,
+        -3.5,
+        3.5,
+        0.0,
+        3.0
+      ],
+      "total_2cm": 0.03767767436408665,
+      "estructura_2cm": 0.039449257425742554,
+      "objetos_2cm": 0.001111192554514718,
+      "total_5cm": 0.19288207989180944,
+      "estructura_5cm": 0.20166460396039596,
+      "objetos_5cm": 0.011605788902709278,
+      "total_10cm": 0.3804028006259233,
+      "estructura_10cm": 0.3965655940594057,
+      "objetos_10cm": 0.04679355312900869,
+      "por_modelo_5cm": {
+        "mesa_1": 0.0,
+        "mesa_2": 0.0,
+        "mesa_3": 0.0,
+        "objetivo_h010": 0.0,
+        "objetivo_h050": 0.0,
+        "objetivo_h100": 0.0,
+        "objetivo_h150": 0.0,
+        "pared_xn": 0.2875297619047619,
+        "pared_xp": 0.3017857142857143,
+        "pared_yn": 0.3228125,
+        "pared_yp": 0.32143229166666665,
+        "piso": 0.0,
+        "poste": 0.11853720050441362,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "silla_3": 0.0,
+        "techo": 0.23033482142857145
+      }
+    },
+    "puntos_por_m2": 79.99563633268069
+  },
+  "comparacion": [],
+  "avisos": []
+}

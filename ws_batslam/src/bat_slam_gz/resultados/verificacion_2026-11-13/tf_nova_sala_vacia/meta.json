@@ -1,0 +1,22 @@
+{
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/install/bat_slam_gz/share/bat_slam_gz/config/arreglo_tf_nova.yaml",
+  "modelo": "TF-Nova",
+  "mundo": "sala_vacia",
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.025,
+  "semilla": 0,
+  "giro_fijo": false,
+  "cabeceo_activo": false,
+  "pasos_K": 1,
+  "cabeceo_variante": "",
+  "cabeceo_pos_deg": [
+    0.0
+  ],
+  "cabeceo_orden": "zigzag",
+  "cabeceo_velocidad_deg_s": 400,
+  "f_s_sim_hz": 90.0,
+  "rev_s_sim": 0.238,
+  "delta_az_deg": 0.952,
+  "vueltas_objetivo": 3,
+  "creado": "2026-11-13 03:53:44"
+}

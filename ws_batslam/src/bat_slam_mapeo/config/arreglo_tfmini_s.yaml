@@ -1,0 +1,79 @@
+# bat_slam_mapeo — versión de PRUEBAS DE MAPEO 3D (no es la de la tesis: esa es bat_slam_gz).
+# Punto de partida: el YAML de la tesis con los cambios del usuario (500 Hz, servo 800 °/s,
+# 5 posiciones), más el escenario elegido para mapeo: trípode a 1.4 m en el centro del salón.
+sensor:
+  modelo: TFmini-S
+  fov_v_deg: 2.3            # a_v en simulacion_arreglo.py
+  fov_h_deg: 2.0            # a_h
+  rayos_v: 5                # rejilla de rayos dentro del cono (emula el haz)
+  rayos_h: 5
+  rango_min_m: 0.10         # rho_min
+  rango_max_m: 12.0
+  sigma_m: 0.03             # ruido de distancia (supuesto de la guía: ±6 cm ≈ 2σ)
+  frecuencia_hz: 500        # f_max en simulacion_arreglo.py
+  reduccion: media_ponderada   # min | media | media_ponderada
+  # gpu_lidar de Gazebo Harmonic dimensiona su textura por el número de rayos (5x5 -> 128 px,
+  # error de elevación ±0.45°).  Se renderizan 513 columnas y se conserva la rejilla nominal.
+  textura_hd: true
+
+arreglo:
+  geometria: columna        # columna | arco
+  n_sensores: 15
+  angulos_deg: [-0.81, 1.23, 3.34, 5.45, 7.57, 9.66, 11.76, 13.87,
+                15.95, 18.04, 20.13, 22.24, 24.35, 26.46, 28.56]   # abajo -> arriba (diseño de la tesis)
+  pitch_m: 0.020            # separación vertical entre sensores
+  radio_arco_m: 0.143       # solo arco
+  r0_m: 0.03                # eje de giro -> cara frontal
+  altura_centro_m: 1.4      # trípode (la tesis usa 0.191)
+  posicion_xy_m: [2.5, 0.0] # centro del salón de 8 x 7 m (la tesis usa [0, 0])
+
+giro:
+  rev_s: 1.32               # cumple rev_s <= frecuencia_hz * fov_h_deg / 360 = 2.778
+  escala_tiempo: 0.1
+
+cabeceo:                    # se elige desde el launch con cabeceo:=<variante>; cabeceo:=no lo apaga
+  activo: true              # sin cabeceo:= se usan pasos_K / paso_deg de aquí (0, 1, 2, 3, 4°)
+  pasos_K: 5
+  paso_deg: 1.0
+  orden: zigzag             # el servo recorre las posiciones ordenadas: subiendo y luego bajando
+  velocidad_deg_s: 800      # SUPUESTO del usuario (se escala con escala_tiempo)
+  # Formas de definir las posiciones (elevación que se suma a todos los haces, grados):
+  #   pasos_K + paso_deg (+ inicio_deg o centrado: true)   posiciones uniformes;
+  #       paso_deg: abanico = ancho del abanico (θ_max - θ_min + fov_v), los abanicos se tocan
+  #   subpasos: M (+ subpaso_deg: número | auto)           cada posición se repite M veces corrida
+  #       subpaso_deg; auto = separación media entre haces / M -> filas M veces más densas
+  #   posiciones_deg: [lista]                              explícitas (ignoran lo anterior)
+  variantes:
+    guia:                   # 0, 1, 2, 3, 4°
+      pasos_K: 5
+      paso_deg: 1.0
+      inicio_deg: 0.0
+    amplio:                 # 5 abanicos: -63.34, -31.67, 0, +31.67, +63.34° (haces de -65° a +93°)
+      pasos_K: 5
+      paso_deg: abanico
+      centrado: true
+    amplio_x3:              # los 5 abanicos x 3 subpasos de 0.70°: filas cada 0.7° (15 posiciones)
+      pasos_K: 5
+      paso_deg: abanico
+      centrado: true
+      subpasos: 3
+      subpaso_deg: auto
+    amplio_x5:              # los 5 abanicos x 5 subpasos de 0.42°: filas cada 0.42° (25 posiciones)
+      pasos_K: 5
+      paso_deg: abanico
+      centrado: true
+      subpasos: 5
+      subpaso_deg: auto
+
+evaluacion:
+  r_roi_m: 6.0              # cilindro de cobertura (se recorta a la sala, ver caja interior)
+  altura_techo_m: 3.0
+  alcance_m: 10.0
+  voxel_m: 0.05
+  umbral_error_m: 0.10
+  vueltas_por_corrida: 3
+  r_cerca_m: 2.0
+  z_cerca_m: 0.5
+  paso_superficie_m: 0.025  # muestreo de las superficies del mundo para la completitud
+
+esperado: {}                # las predicciones de Python son para el diseño de la tesis (h = 0.191 m)

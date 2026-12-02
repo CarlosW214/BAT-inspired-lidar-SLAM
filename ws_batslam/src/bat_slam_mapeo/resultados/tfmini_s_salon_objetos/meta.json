@@ -1,0 +1,22 @@
+{
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/install/bat_slam_mapeo/share/bat_slam_mapeo/config/arreglo_tfmini_s.yaml",
+  "modelo": "TFmini-S",
+  "mundo": "salon_objetos",
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.03,
+  "semilla": 0,
+  "giro_fijo": false,
+  "cabeceo_activo": false,
+  "pasos_K": 1,
+  "cabeceo_variante": "",
+  "cabeceo_pos_deg": [
+    0.0
+  ],
+  "cabeceo_orden": "zigzag",
+  "cabeceo_velocidad_deg_s": 800,
+  "f_s_sim_hz": 50.0,
+  "rev_s_sim": 0.132,
+  "delta_az_deg": 0.9504000000000001,
+  "vueltas_objetivo": 3,
+  "creado": "2026-11-09 15:14:02"
+}

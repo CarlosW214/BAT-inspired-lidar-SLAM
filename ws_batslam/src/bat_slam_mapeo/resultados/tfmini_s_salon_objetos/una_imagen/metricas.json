@@ -1,0 +1,187 @@
+{
+  "modelo": "TFmini-S",
+  "mundo": "salon_objetos",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/config/arreglo_tfmini_s.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_mapeo/resultados/tfmini_s_salon_objetos",
+  "n_vueltas": 1,
+  "n_puntos": 5685,
+  "n_sin_retorno": 0,
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.03,
+  "error_mapa": {
+    "n_puntos": 5685,
+    "media_m": 0.019208701610021077,
+    "rmse_m": 0.027646421698837336,
+    "p95_m": 0.04704598221985624,
+    "max_m": 0.29820488604471246,
+    "pct_dentro_umbral": 99.36675461741424,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "mesa_1": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "mesa_2": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "mesa_3": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h010": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h050": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h100": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h150": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 833,
+      "detectado": true
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 883,
+      "detectado": true
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 1125,
+      "detectado": true
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 1121,
+      "detectado": true
+    },
+    "piso": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "poste": {
+      "puntos_a_10cm": 13,
+      "detectado": true
+    },
+    "silla_1": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "silla_2": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "silla_3": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "techo": {
+      "puntos_a_10cm": 1674,
+      "detectado": true
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0,
+    379.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.78787878787875,
+  "cobertura": {
+    "cobertura_volumetrica": 0.5631688988095238,
+    "voxeles_roi": 1344000,
+    "voxel_m": 0.05,
+    "cobertura_zona_cercana": 0.0
+  },
+  "mapeo": {
+    "caja_interior": [
+      -1.5,
+      6.5,
+      -3.5,
+      3.5,
+      0.0,
+      3.0
+    ],
+    "posiciones_servo": 1,
+    "tiempo_imagen_real_s": 0.7575757575757576,
+    "tiempo_total_real_s": 0.7575757575757576,
+    "puntos_por_imagen": 5685.0,
+    "completitud": {
+      "paso_superficie_m": 0.025,
+      "area_m2": 211.78655207569952,
+      "n_muestras": 340924,
+      "caja_interior": [
+        -1.5,
+        6.5,
+        -3.5,
+        3.5,
+        0.0,
+        3.0
+      ],
+      "total_2cm": 0.01500862487937454,
+      "estructura_2cm": 0.01571782178217821,
+      "objetos_2cm": 0.0003703975181715726,
+      "total_5cm": 0.1407448852774619,
+      "estructura_5cm": 0.14734839108910883,
+      "objetos_5cm": 0.004444770218058872,
+      "total_10cm": 0.35619936946492453,
+      "estructura_10cm": 0.37240408415841564,
+      "objetos_10cm": 0.021724843322757658,
+      "por_modelo_5cm": {
+        "mesa_1": 0.0,
+        "mesa_2": 0.0,
+        "mesa_3": 0.0,
+        "objetivo_h010": 0.0,
+        "objetivo_h050": 0.0,
+        "objetivo_h100": 0.0,
+        "objetivo_h150": 0.0,
+        "pared_xn": 0.20752976190476188,
+        "pared_xp": 0.2201785714285714,
+        "pared_yn": 0.24036458333333333,
+        "pared_yp": 0.23989583333333334,
+        "piso": 0.0,
+        "poste": 0.045397225725094574,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "silla_3": 0.0,
+        "techo": 0.16529017857142855
+      }
+    },
+    "puntos_por_m2": 26.673081669419975
+  },
+  "comparacion": [
+    {
+      "metrica": "cobertura volumétrica [fracción]",
+      "python": null,
+      "gazebo": 0.5631688988095238,
+      "dif_abs": null,
+      "criterio": "≤ 0.03 (3 p.p.)",
+      "cumple": null
+    },
+    {
+      "metrica": "cobertura zona cercana (r ≤ 2 m, z ≤ 0.5 m)",
+      "python": null,
+      "gazebo": 0.0,
+      "dif_abs": null
+    }
+  ],
+  "avisos": []
+}

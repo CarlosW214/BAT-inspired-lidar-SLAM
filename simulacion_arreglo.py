@@ -173,7 +173,7 @@ if __name__ == "__main__":
     for nombre, R in resultados.items():
         s, x = sensores_lidar[nombre], R["x"]
         th = angulos(x)
-        print(f"\n================ {nombre} ================")
+        print(f"\n------------- {nombre} -----------------")
         print("frente de Pareto:  radio zona ciega inferior [m] | cobertura salon")
         for p in R["P"]:
             print(f"   {-p[1]:5.2f}{'+' if -p[1] >= D_CAP else ' '} | {100*p[0]:5.1f} %")
@@ -201,9 +201,9 @@ if __name__ == "__main__":
         ch = np.array([c[:2] for c in R["curva_h"]])
         ax[1].plot(ch[:, 0], 100 * ch[:, 1], "-", marker=marcas[n], c=colores[n],
                    lw=2, ms=8, label=f"{n} (piso ≤ {R['eps']:.2f} m)")
-    ax[0].set_xlabel("radio de la zona ciega inferior [m]  (6 = piso no visible)")
+    ax[0].set_xlabel("radio de la zona ciega inferior [m]  (6 no se ve)")
     ax[0].set_ylabel("cobertura volumétrica del salón [%]")
-    ax[0].set_title("Frentes de Pareto (★ = punto de rodilla)")
+    ax[0].set_title("Frentes de Pareto")
     ax[1].set_xlabel("altura del centro del arreglo h [m]")
     ax[1].set_ylabel("cobertura volumétrica óptima [%]")
     ax[1].set_title("Cobertura óptima según altura de montaje")

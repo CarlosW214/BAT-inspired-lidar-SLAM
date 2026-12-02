@@ -1,0 +1,396 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "01405eed-15ab-4772-be10-14a8fe156d47")
+	(paper "A4")
+	(lib_symbols)
+	(text "1    Esta página\n2    Alimentación\n3	 Microcontrolador + FPGA\n4    Conectores LiDAR\n5    RF\n6    Conectores\n"
+		(exclude_from_sim no)
+		(at 158.242 140.208 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "9cd23926-d0cb-4dde-b44f-3d8a27e6f842")
+	)
+	(text "Descripción"
+		(exclude_from_sim no)
+		(at 158.75 49.784 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 4 4)
+			)
+			(justify left)
+		)
+		(uuid "c6d49bea-d4c8-48a6-81cd-dd54a049c78e")
+	)
+	(text "Indice"
+		(exclude_from_sim no)
+		(at 158.75 134.112 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 4 4)
+			)
+			(justify left)
+		)
+		(uuid "d5f63632-6e89-4ba0-a500-cd56005e0287")
+	)
+	(text "C 100"
+		(exclude_from_sim no)
+		(at 42.672 28.194 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 15 15)
+			)
+		)
+		(uuid "d959555d-78e5-4434-af19-d614d0885eed")
+	)
+	(text "Esta PCB constituye la instrumentación electrónica de un sistema de\nlocalización y mapeo simultáneos (SLAM) inspirado en el mecanismo de\necolocalización de los murciélagos del suborden Microchiroptera.\n\nLa instrumentación se diseñó para gestionar 15 sensores LiDAR de punto\núnico (TFmini-S) con una frecuencia de muestreo mínima de 500 Hz por\nsensor. Además, controla dos motores BLDC (motores de corriente directa\nsin escobillas) que rotan los ejes Z y Y, e integra sensores\npropioceptivos (IMU y encoders) para estimar la posición del robot en\nun entorno desconocido.\n\nLa arquitectura combina un microcontrolador STM32H7 con una FPGA de\nbajo costo (Tang Nano). Gracias a su capacidad de procesamiento en\nparalelo, la FPGA adquiere simultáneamente los datos de los 15 sensores\nLiDAR y los transfiere al STM32H7 mediante SPI. El STM32H7 envía\ndespués esta información a un módulo de radio (MDBT50Q-U1MV2), que la\ntransmite a una unidad de procesamiento dedicada, donde se reconstruye\nel entorno como una nube de puntos.\n\nEl STM32H7 coordina el movimiento de ambos ejes: envía las referencias\nde posición y velocidad por bus CAN a los controladores FOC\n(Field-Oriented Control) de cada motor."
+		(exclude_from_sim no)
+		(at 159.004 55.372 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "db50b532-6277-4fe5-95cf-8672040291b1")
+	)
+	(text "Prototipo biomimético de un sistema de localización y mapeo simultáneo basado en la ecolocalización utilizada por murciélagos del suborden Microchiroptera"
+		(exclude_from_sim no)
+		(at 138.176 40.132 0)
+		(effects
+			(font
+				(face "Helvetica-Normal")
+				(size 2.5 2.5)
+			)
+		)
+		(uuid "fb6f7170-8325-445b-822b-dfcb83d8275d")
+	)
+	(polyline
+		(pts
+			(xy 158.75 52.832) (xy 269.24 52.832)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(uuid "14651eea-f1de-4b33-bd53-e25b9e82440d")
+	)
+	(polyline
+		(pts
+			(xy 158.75 137.16) (xy 269.24 137.16)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(uuid "8b85bde6-b4e5-41de-b879-b2fd2fee1257")
+	)
+	(polyline
+		(pts
+			(xy 15.494 35.56) (xy 274.574 35.56)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(uuid "b26a4f1b-dddd-4fa3-a0fc-d8399e9c220e")
+	)
+	(sheet
+		(at 101.6 63.5)
+		(size 16.51 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "226079a5-e264-4dac-a985-e13eaf625ecf")
+		(property "Sheetname" "Conectores_LiDAR"
+			(at 101.6 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LiDAR.kicad_sch"
+			(at 101.6 92.0246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 63.5)
+		(size 12.7 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a66d56f-9ec3-4d5b-8d5b-2cb0b4fd58ad")
+		(property "Sheetname" "Alimentación"
+			(at 27.94 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 27.94 78.0546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 83.82)
+		(size 16.51 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5bf56e96-22f3-43f4-9f7a-1a4c8b134655")
+		(property "Sheetname" "RF"
+			(at 27.94 83.1084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RF.kicad_sch"
+			(at 27.94 109.8046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 102.87)
+		(size 16.51 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6611a17d-8df2-4f4c-a964-816884e2291b")
+		(property "Sheetname" "Connectores"
+			(at 101.6 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 101.6 119.9646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 63.5)
+		(size 34.29 71.12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7aa7bb5c-9c15-40ac-a0f6-cf6b47e5babd")
+		(property "Sheetname" "MIcrocontrolador + FPGA"
+			(at 55.88 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 55.88 135.2046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 127)
+		(size 16.51 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "911e25c1-e6bf-4be7-9bf4-661bd2bf4b67")
+		(property "Sheetname" "Sensores_memoria_SD"
+			(at 101.6 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SD.kicad_sch"
+			(at 101.6 144.0946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "C_100"
+				(path "/01405eed-15ab-4772-be10-14a8fe156d47"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

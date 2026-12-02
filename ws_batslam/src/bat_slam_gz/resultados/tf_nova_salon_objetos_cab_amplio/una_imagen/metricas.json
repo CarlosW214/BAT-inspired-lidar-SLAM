@@ -1,0 +1,741 @@
+{
+  "modelo": "TF-Nova",
+  "mundo": "salon_objetos",
+  "config": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/config/arreglo_tf_nova.yaml",
+  "datos": "/home/carlo/Bat_SLAM/ws_batslam/src/bat_slam_gz/resultados/tf_nova_salon_objetos_cab_amplio",
+  "n_vueltas": 1,
+  "n_puntos": 17190,
+  "n_sin_retorno": 0,
+  "reduccion": "media_ponderada",
+  "sigma_m": 0.025,
+  "error_mapa": {
+    "n_puntos": 17190,
+    "media_m": 0.04235208715445341,
+    "rmse_m": 0.10326693821472394,
+    "p95_m": 0.24700090321843368,
+    "max_m": 1.1914912171594076,
+    "pct_dentro_umbral": 89.27283304246654,
+    "umbral_m": 0.1
+  },
+  "deteccion": {
+    "mesa_1": {
+      "puntos_a_10cm": 35,
+      "detectado": true
+    },
+    "mesa_2": {
+      "puntos_a_10cm": 35,
+      "detectado": true
+    },
+    "mesa_3": {
+      "puntos_a_10cm": 113,
+      "detectado": true
+    },
+    "objetivo_h010": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h050": {
+      "puntos_a_10cm": 1,
+      "detectado": false
+    },
+    "objetivo_h100": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "objetivo_h150": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "pared_xn": {
+      "puntos_a_10cm": 3675,
+      "detectado": true
+    },
+    "pared_xp": {
+      "puntos_a_10cm": 485,
+      "detectado": true
+    },
+    "pared_yn": {
+      "puntos_a_10cm": 1433,
+      "detectado": true
+    },
+    "pared_yp": {
+      "puntos_a_10cm": 1107,
+      "detectado": true
+    },
+    "piso": {
+      "puntos_a_10cm": 5983,
+      "detectado": true
+    },
+    "poste": {
+      "puntos_a_10cm": 0,
+      "detectado": false
+    },
+    "silla_1": {
+      "puntos_a_10cm": 5,
+      "detectado": true
+    },
+    "silla_2": {
+      "puntos_a_10cm": 6,
+      "detectado": true
+    },
+    "silla_3": {
+      "puntos_a_10cm": 1,
+      "detectado": false
+    },
+    "techo": {
+      "puntos_a_10cm": 2467,
+      "detectado": true
+    }
+  },
+  "mediciones_por_sensor_por_vuelta": [
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0,
+    1146.0
+  ],
+  "mediciones_esperadas_por_sensor_por_vuelta": 378.1512605042017,
+  "cabeceo": {
+    "variante": "amplio",
+    "posiciones_deg": [
+      -26.78,
+      0.0,
+      26.78
+    ],
+    "orden": "zigzag",
+    "pasos_K": 3,
+    "velocidad_deg_s": 400,
+    "tiempo_imagen_real_s": 1.2605042016806722,
+    "pct_en_movimiento": 10.645724258289704,
+    "sector_en_movimiento_deg_por_vuelta": 38.324607329842934,
+    "por_posicion": [
+      {
+        "posicion": 0,
+        "elevacion_deg": -26.78,
+        "n_mediciones": 5730,
+        "sensores": 15,
+        "sensores_verificados": 15,
+        "error_max_deg": 0.0448720376633176,
+        "cumple": true,
+        "imposibles": 0,
+        "ocluidos": 33,
+        "por_sensor": [
+          {
+            "sensor": 0,
+            "theta_yaml_deg": -2.46,
+            "theta_esperado_deg": -29.240000000000002,
+            "n_subrayos": 10034,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -29.195127962336684,
+            "error_deg": 0.0448720376633176,
+            "dispersion_deg": 0.008146739703615236,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 1,
+            "theta_yaml_deg": -0.54,
+            "theta_esperado_deg": -27.320000000000004,
+            "n_subrayos": 9978,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -27.294664670206508,
+            "error_deg": 0.0253353297934914,
+            "dispersion_deg": 0.0026675474001759403,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 2,
+            "theta_yaml_deg": 1.19,
+            "theta_esperado_deg": -25.590000000000003,
+            "n_subrayos": 9945,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -25.566796425361417,
+            "error_deg": 0.023203574638582136,
+            "dispersion_deg": 0.0015457340978805023,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 3,
+            "theta_yaml_deg": 3.08,
+            "theta_esperado_deg": -23.700000000000003,
+            "n_subrayos": 9980,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -23.685815100840507,
+            "error_deg": 0.014184899159493725,
+            "dispersion_deg": 0.001877384292476858,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 4,
+            "theta_yaml_deg": 4.98,
+            "theta_esperado_deg": -21.799999999999997,
+            "n_subrayos": 9951,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -21.78981812765511,
+            "error_deg": 0.010181872344889875,
+            "dispersion_deg": 0.002611139730243295,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 5,
+            "theta_yaml_deg": 6.93,
+            "theta_esperado_deg": -19.849999999999998,
+            "n_subrayos": 10033,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -19.841414262579704,
+            "error_deg": 0.008585737420296446,
+            "dispersion_deg": 0.0030619827690028245,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 6,
+            "theta_yaml_deg": 8.88,
+            "theta_esperado_deg": -17.9,
+            "n_subrayos": 10078,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -17.8923956185727,
+            "error_deg": 0.007604381427299245,
+            "dispersion_deg": 0.0019220797035393034,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 7,
+            "theta_yaml_deg": 10.81,
+            "theta_esperado_deg": -15.969999999999999,
+            "n_subrayos": 10038,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -15.96426450384145,
+            "error_deg": 0.005735496158550291,
+            "dispersion_deg": 0.0026153300734135243,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 8,
+            "theta_yaml_deg": 12.74,
+            "theta_esperado_deg": -14.04,
+            "n_subrayos": 10014,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -14.035285643197273,
+            "error_deg": 0.004714356802727693,
+            "dispersion_deg": 0.0030965080532121547,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 9,
+            "theta_yaml_deg": 14.69,
+            "theta_esperado_deg": -12.090000000000002,
+            "n_subrayos": 9925,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -12.086622949080857,
+            "error_deg": 0.003377050919144864,
+            "dispersion_deg": 0.002964669703491296,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 10,
+            "theta_yaml_deg": 16.61,
+            "theta_esperado_deg": -10.17,
+            "n_subrayos": 9190,
+            "n_imposibles": 0,
+            "n_ocluidos": 1,
+            "theta_medido_deg": -10.167600661835394,
+            "error_deg": 0.0023993381646079115,
+            "dispersion_deg": 0.002733026894093271,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 11,
+            "theta_yaml_deg": 18.54,
+            "theta_esperado_deg": -8.240000000000002,
+            "n_subrayos": 7400,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -8.238198307931697,
+            "error_deg": 0.0018016920683052717,
+            "dispersion_deg": 0.0029157505917769555,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 12,
+            "theta_yaml_deg": 20.15,
+            "theta_esperado_deg": -6.630000000000001,
+            "n_subrayos": 6617,
+            "n_imposibles": 0,
+            "n_ocluidos": 13,
+            "theta_medido_deg": -6.628730740002478,
+            "error_deg": 0.0012692599975245855,
+            "dispersion_deg": 0.0029056890561705018,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 13,
+            "theta_yaml_deg": 21.73,
+            "theta_esperado_deg": -5.050000000000001,
+            "n_subrayos": 3959,
+            "n_imposibles": 0,
+            "n_ocluidos": 15,
+            "theta_medido_deg": -5.0497141271637425,
+            "error_deg": 0.00028587283625824966,
+            "dispersion_deg": 0.0028489293550997274,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 14,
+            "theta_yaml_deg": 23.32,
+            "theta_esperado_deg": -3.460000000000001,
+            "n_subrayos": 1304,
+            "n_imposibles": 0,
+            "n_ocluidos": 4,
+            "theta_medido_deg": -3.460890221573358,
+            "error_deg": -0.0008902215733570529,
+            "dispersion_deg": 0.001863836416411857,
+            "cumple_0p1": true
+          }
+        ],
+        "residuo_distancia": {
+          "n": 150000,
+          "media_m": 1.637247349686499e-05,
+          "mediana_abs_m": 0.00020696902673447704,
+          "p95_abs_m": 0.0017974188772332585,
+          "max_abs_m": 3.3378581108921273
+        }
+      },
+      {
+        "posicion": 1,
+        "elevacion_deg": 0.0,
+        "n_mediciones": 4815,
+        "sensores": 15,
+        "sensores_verificados": 8,
+        "error_max_deg": 0.004717413426272188,
+        "cumple": true,
+        "imposibles": 0,
+        "ocluidos": 10,
+        "por_sensor": [
+          {
+            "sensor": 0,
+            "theta_yaml_deg": -2.46,
+            "theta_esperado_deg": -2.46,
+            "n_subrayos": 9546,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": -2.4552825865737278,
+            "error_deg": 0.004717413426272188,
+            "dispersion_deg": 0.002195799095920936,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 1,
+            "theta_yaml_deg": -0.54,
+            "theta_esperado_deg": -0.54,
+            "n_subrayos": 1669,
+            "n_imposibles": 0,
+            "n_ocluidos": 10,
+            "theta_medido_deg": -0.5411003808630882,
+            "error_deg": -0.0011003808630881684,
+            "dispersion_deg": 0.0013248019975733438,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 2,
+            "theta_yaml_deg": 1.19,
+            "theta_esperado_deg": 1.19,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 3,
+            "theta_yaml_deg": 3.08,
+            "theta_esperado_deg": 3.08,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 4,
+            "theta_yaml_deg": 4.98,
+            "theta_esperado_deg": 4.98,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 5,
+            "theta_yaml_deg": 6.93,
+            "theta_esperado_deg": 6.93,
+            "n_subrayos": 184,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 6.925753235215136,
+            "error_deg": -0.004246764784864077,
+            "dispersion_deg": 0.0015875520861738934,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 6,
+            "theta_yaml_deg": 8.88,
+            "theta_esperado_deg": 8.88,
+            "n_subrayos": 603,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 8.880567034541095,
+            "error_deg": 0.0005670345410937472,
+            "dispersion_deg": 0.002331755785032641,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 7,
+            "theta_yaml_deg": 10.81,
+            "theta_esperado_deg": 10.81,
+            "n_subrayos": 356,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 10.806298559927281,
+            "error_deg": -0.003701440072719109,
+            "dispersion_deg": 0.002116285453936051,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 8,
+            "theta_yaml_deg": 12.74,
+            "theta_esperado_deg": 12.74,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 9,
+            "theta_yaml_deg": 14.69,
+            "theta_esperado_deg": 14.69,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 10,
+            "theta_yaml_deg": 16.61,
+            "theta_esperado_deg": 16.61,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 11,
+            "theta_yaml_deg": 18.54,
+            "theta_esperado_deg": 18.54,
+            "n_subrayos": 0,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": null,
+            "error_deg": null,
+            "cumple_0p1": null,
+            "nota": "sin impactos en superficies horizontales dentro del rango"
+          },
+          {
+            "sensor": 12,
+            "theta_yaml_deg": 20.15,
+            "theta_esperado_deg": 20.15,
+            "n_subrayos": 173,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 20.15276267413856,
+            "error_deg": 0.00276267413856246,
+            "dispersion_deg": 0.0008654121632432066,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 13,
+            "theta_yaml_deg": 21.73,
+            "theta_esperado_deg": 21.73,
+            "n_subrayos": 1366,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 21.73213961157868,
+            "error_deg": 0.0021396115786807,
+            "dispersion_deg": 0.002646157179887254,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 14,
+            "theta_yaml_deg": 23.32,
+            "theta_esperado_deg": 23.32,
+            "n_subrayos": 2219,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 23.321427809320465,
+            "error_deg": 0.0014278093204644904,
+            "dispersion_deg": 0.0030100562656478758,
+            "cumple_0p1": true
+          }
+        ],
+        "residuo_distancia": {
+          "n": 144450,
+          "media_m": -0.00028797696462045384,
+          "mediana_abs_m": 0.0009545626868097123,
+          "p95_abs_m": 0.005887193770314747,
+          "max_abs_m": 3.476495997144167
+        }
+      },
+      {
+        "posicion": 2,
+        "elevacion_deg": 26.78,
+        "n_mediciones": 4815,
+        "sensores": 15,
+        "sensores_verificados": 15,
+        "error_max_deg": 0.0033595879455496913,
+        "cumple": true,
+        "imposibles": 0,
+        "ocluidos": 0,
+        "por_sensor": [
+          {
+            "sensor": 0,
+            "theta_yaml_deg": -2.46,
+            "theta_esperado_deg": 24.32,
+            "n_subrayos": 1558,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 24.321991137725117,
+            "error_deg": 0.0019911377251160545,
+            "dispersion_deg": 0.0027120328069354382,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 1,
+            "theta_yaml_deg": -0.54,
+            "theta_esperado_deg": 26.24,
+            "n_subrayos": 2273,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 26.24161874780026,
+            "error_deg": 0.00161874780025828,
+            "dispersion_deg": 0.0030575406736939037,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 2,
+            "theta_yaml_deg": 1.19,
+            "theta_esperado_deg": 27.97,
+            "n_subrayos": 2507,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 27.971782647990985,
+            "error_deg": 0.0017826479909825999,
+            "dispersion_deg": 0.0030464142394457383,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 3,
+            "theta_yaml_deg": 3.08,
+            "theta_esperado_deg": 29.86,
+            "n_subrayos": 2787,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 29.86193141780508,
+            "error_deg": 0.0019314178050811037,
+            "dispersion_deg": 0.003032301430517803,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 4,
+            "theta_yaml_deg": 4.98,
+            "theta_esperado_deg": 31.76,
+            "n_subrayos": 3108,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 31.762041609626316,
+            "error_deg": 0.002041609626314056,
+            "dispersion_deg": 0.003021826745773115,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 5,
+            "theta_yaml_deg": 6.93,
+            "theta_esperado_deg": 33.71,
+            "n_subrayos": 3494,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 33.712262919263395,
+            "error_deg": 0.0022629192633933926,
+            "dispersion_deg": 0.0029931406037913,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 6,
+            "theta_yaml_deg": 8.88,
+            "theta_esperado_deg": 35.660000000000004,
+            "n_subrayos": 3988,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 35.66244044960057,
+            "error_deg": 0.002440449600561223,
+            "dispersion_deg": 0.003078860090417024,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 7,
+            "theta_yaml_deg": 10.81,
+            "theta_esperado_deg": 37.59,
+            "n_subrayos": 5029,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 37.59266950404118,
+            "error_deg": 0.002669504041177717,
+            "dispersion_deg": 0.0031556906826830655,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 8,
+            "theta_yaml_deg": 12.74,
+            "theta_esperado_deg": 39.52,
+            "n_subrayos": 6425,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 39.52284631739913,
+            "error_deg": 0.002846317399125553,
+            "dispersion_deg": 0.0032595054088959685,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 9,
+            "theta_yaml_deg": 14.69,
+            "theta_esperado_deg": 41.470000000000006,
+            "n_subrayos": 6502,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 41.47297613895067,
+            "error_deg": 0.002976138950666396,
+            "dispersion_deg": 0.003298864290282033,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 10,
+            "theta_yaml_deg": 16.61,
+            "theta_esperado_deg": 43.39,
+            "n_subrayos": 6585,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 43.392904238981686,
+            "error_deg": 0.0029042389816851255,
+            "dispersion_deg": 0.0033004343896827493,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 11,
+            "theta_yaml_deg": 18.54,
+            "theta_esperado_deg": 45.32,
+            "n_subrayos": 6682,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 45.32283184343727,
+            "error_deg": 0.002831843437274273,
+            "dispersion_deg": 0.0032569915194997634,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 12,
+            "theta_yaml_deg": 20.15,
+            "theta_esperado_deg": 46.93,
+            "n_subrayos": 6771,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 46.93330692418981,
+            "error_deg": 0.0033069241898111557,
+            "dispersion_deg": 0.003404850611685717,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 13,
+            "theta_yaml_deg": 21.73,
+            "theta_esperado_deg": 48.51,
+            "n_subrayos": 6846,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 48.51297971120916,
+            "error_deg": 0.0029797112091607403,
+            "dispersion_deg": 0.0032790626951459956,
+            "cumple_0p1": true
+          },
+          {
+            "sensor": 14,
+            "theta_yaml_deg": 23.32,
+            "theta_esperado_deg": 50.1,
+            "n_subrayos": 6870,
+            "n_imposibles": 0,
+            "n_ocluidos": 0,
+            "theta_medido_deg": 50.10335958794555,
+            "error_deg": 0.0033595879455496913,
+            "dispersion_deg": 0.003484008259144744,
+            "cumple_0p1": true
+          }
+        ],
+        "residuo_distancia": {
+          "n": 144450,
+          "media_m": 4.292994283081705e-05,
+          "mediana_abs_m": 0.00034852172110433344,
+          "p95_abs_m": 0.0035091609390807306,
+          "max_abs_m": 1.5037536031063046
+        }
+      }
+    ],
+    "error_mapa_por_estado_servo": {
+      "asentado": {
+        "n": 15360,
+        "media_m": 0.042128558096324854,
+        "p95_m": 0.2596563933260405,
+        "pct_dentro_umbral": 89.81770833333333
+      },
+      "en_movimiento": {
+        "n": 1830,
+        "media_m": 0.044228265478417704,
+        "p95_m": 0.1977110020867114,
+        "pct_dentro_umbral": 84.69945355191257
+      }
+    },
+    "cumple": true
+  },
+  "comparacion": [],
+  "avisos": []
+}

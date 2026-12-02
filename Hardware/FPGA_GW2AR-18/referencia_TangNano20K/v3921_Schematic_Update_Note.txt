@@ -1,0 +1,36 @@
+Schematic Update Note
+
+Project: Tang Nano 20K (3921)
+Date: 2026-10-28
+Schematic revision: 1.31
+Scope: Net-label corrections
+
+SUMMARY
+
+Corrected net labels whose encoded FPGA pin number did not match the
+actual IC1 pin. Electrical connectivity is unchanged.
+
+
+CHANGES
+
+1. DISPLAY - LCD_INIT0..3
+
+Local labels corrected to match the actual FPGA connections:
+
+    LCD_INIT0 -> IC1.18 -> PIN18_SYS_LED3
+    LCD_INIT1 -> IC1.19 -> PIN19_SYS_LED4
+    LCD_INIT2 -> IC1.20 -> PIN20_SYS_LED5
+    LCD_INIT3 -> IC1.17 -> PIN17_SYS_LED2
+
+2. IC1.13 - multiplexed function
+
+Labels unified to PIN13_HSPI_SCLK_5351clk2 to indicate dual use
+(HSPI clock and 5351 clock).
+
+
+VERIFICATION
+
+- Netlist regenerated after the changes.
+- All PINxx labels now match the corresponding IC1 pin numbers.
+- SDIO and AUDIO nets were already correct; no changes were required.
+- Schematic PDF regenerated on 2026-10-28 with the updated title block.

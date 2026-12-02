@@ -1,0 +1,66 @@
+# Única fuente de verdad de la geometría del arreglo TF-Nova.
+# Valores tomados de la corrida de simulacion_arreglo.py (Resultados_simulacion_arreglo.txt,
+# rodilla del frente de Pareto).  Línea de 14° HORIZONTAL (a_h = 14, a_v = 1, como en Python).
+sensor:
+  modelo: TF-Nova
+  fov_v_deg: 1.0            # a_v
+  fov_h_deg: 14.0           # a_h
+  rayos_v: 2
+  rayos_h: 15
+  rango_min_m: 0.10         # rho_min
+  rango_max_m: 14.0
+  sigma_m: 0.025            # supuesto: exact = 0.05 m en Python tomado como ≈ 2σ
+  frecuencia_hz: 900        # f_max
+  reduccion: media_ponderada   # min | media | media_ponderada
+  # Desviación de la guía aprobada por el usuario (2026-11-09): ver arreglo_tfmini_s.yaml.
+  # 519 columnas renderizadas (textura 1024 px); se conservan las 15 nominales.
+  textura_hd: true
+
+arreglo:
+  geometria: columna
+  n_sensores: 15
+  angulos_deg: [-2.46, -0.54, 1.19, 3.08, 4.98, 6.93, 8.88, 10.81,
+                12.74, 14.69, 16.61, 18.54, 20.15, 21.73, 23.32]   # abajo -> arriba
+  pitch_m: 0.024
+  radio_arco_m: 0.143       # solo arco
+  r0_m: 0.03
+  altura_centro_m: 0.218
+  posicion_xy_m: [0.0, 0.0]
+
+giro:
+  # Criterio elegido: objeto de 10 cm a 6 m (Δaz ≤ 0.955°):
+  # rev_s ≤ f·min(a_h, p_ciego)/360 = 2.387  ("giro max p/ 10 cm a 6 m").
+  rev_s: 2.38               # cumple rev_s <= frecuencia_hz * fov_h_deg / 360 = 35
+  escala_tiempo: 0.1
+
+cabeceo:                    # opcional (Paso 7). Se activa desde el launch con cabeceo:=<variante>
+  activo: false
+  pasos_K: 3
+  paso_deg: 2.0
+  orden: zigzag             # 0,1,2,2,1,0,...  (ciclico: 0,1,2,0,1,2,...)
+  velocidad_deg_s: 400      # SUPUESTO: servo tipo MG996R, ~0.15 s/60° (se escala con escala_tiempo)
+  variantes:
+    guia:                   # valores por defecto de Setup_gazebo.txt: 0°, +2°, +4°
+      pasos_K: 3
+      paso_deg: 2.0
+      inicio_deg: 0.0
+    amplio:                 # un abanico de distancia: paso = θ_max - θ_min + fov_v = 26.78°
+      pasos_K: 3            # -> posiciones -26.78°, 0°, +26.78°
+      paso_deg: abanico
+      centrado: true
+
+evaluacion:
+  r_roi_m: 6.0
+  altura_techo_m: 3.0
+  alcance_m: 10.0
+  voxel_m: 0.05
+  umbral_error_m: 0.10
+  vueltas_por_corrida: 3
+  r_cerca_m: 2.0
+  z_cerca_m: 0.5
+
+esperado:
+  cobertura_volumetrica: 0.3442    # 100 % - 65.584 %
+  cobertura_zona_cercana: 0.3330   # 100 % - 66.705 %
+  piso_visible_desde_m: 0.973
+  techo_visible_desde_m: 5.920

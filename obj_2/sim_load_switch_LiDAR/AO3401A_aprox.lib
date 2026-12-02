@@ -1,0 +1,19 @@
+* AO3401A (AOS) - modelo VDMOS APROXIMADO, ajustado a mano a partir del datasheet
+* AO3401A Rev 3.1 (dic-2023), valores típicos a 25 °C. AOS no publica un modelo SPICE
+* descargable para esta pieza, así que este modelo NO es del fabricante.
+*
+* Objetivos del ajuste (datasheet, página 2):
+*   VGS(th) = -0.9 V típ (-0.5 a -1.3 V), VDS=VGS, ID=-250 uA
+*   RDS(on) = 41 mOhm típ @ VGS=-10 V, ID=-4 A
+*             47 mOhm típ @ VGS=-4.5 V, ID=-3.5 A
+*             60 mOhm típ @ VGS=-2.5 V, ID=-2.5 A
+*   Ciss = 645 pF, Coss = 80 pF, Crss = 55 pF (VDS=-15 V); Rg = 7.8 Ohm típ
+*   VSD = -0.7 V típ @ IS=-1 A
+* Con Vto=-1.0 y ksubthres=0.05 el modelo da (verif_modelo_AO3401A.cir/.log):
+*   RDS(on) = 41.0 / 47.3 / 61.6 mOhm, VGS(th) = -0.88 V, VSD = -0.71 V
+* Para el peor caso del datasheet (VGS(th) = -1.3 V) usar VTO_Q1 = -1.42.
+*
+.param VTO_Q1=-1.0
+.model AO3401A VDMOS(pchan Vto={VTO_Q1} Kp=28 mtriode=1 Rs=7m Rd=30m Rg=7.8 Lambda=0.002
++ ksubthres=0.05 Cgs=590p Cgdmax=300p Cgdmin=40p A=0.5 Cjo=60p M=0.4 Vj=0.8
++ Is=2e-10 N=1.2 Rb=20m mfg=AOS_aprox Vds=-30 Ron=50m Qg=7n)
