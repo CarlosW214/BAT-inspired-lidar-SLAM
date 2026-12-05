@@ -9499,12 +9499,6 @@
 		(uuid "505baf8d-62be-4769-a162-ceca611208c9")
 	)
 	(junction
-		(at 152.4 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "55acbe59-f0ea-4b30-aef1-5ff20cde6305")
-	)
-	(junction
 		(at 369.57 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11232,7 +11226,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 33.02) (xy 152.4 33.02)
+			(xy 147.32 33.02) (xy 158.75 33.02)
 		)
 		(stroke
 			(width 0)
@@ -11419,6 +11413,16 @@
 			(type default)
 		)
 		(uuid "865fe230-c09e-4a94-82c5-f355739e5bb1")
+	)
+	(wire
+		(pts
+			(xy 147.32 31.75) (xy 147.32 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b3be58-43d9-412c-a94a-83df0c47479b")
 	)
 	(wire
 		(pts
@@ -11829,16 +11833,6 @@
 			(type default)
 		)
 		(uuid "a92aec1a-52c0-44b9-a6f0-0f0b18c4d34c")
-	)
-	(wire
-		(pts
-			(xy 152.4 33.02) (xy 158.75 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa99143a-fbf7-446b-8e96-18645ce533c0")
 	)
 	(wire
 		(pts
@@ -15339,7 +15333,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 152.4 33.02 0)
+		(at 147.32 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15349,7 +15343,7 @@
 		(dnp no)
 		(uuid "288b190c-de08-466c-8834-dcfc9c756094")
 		(property "Reference" "#FLG02"
-			(at 152.4 31.115 0)
+			(at 147.32 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15360,7 +15354,8 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 152.4 29.21 0)
+			(at 147.32 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15370,7 +15365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 33.02 0)
+			(at 147.32 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15381,7 +15376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 33.02 0)
+			(at 147.32 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15392,7 +15387,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 152.4 33.02 0)
+			(at 147.32 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
